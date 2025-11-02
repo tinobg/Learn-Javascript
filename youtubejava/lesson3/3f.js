@@ -1,0 +1,1 @@
+alert(`Total cost: 8$`); 
